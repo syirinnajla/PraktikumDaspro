@@ -1,6 +1,4 @@
 package week6;
-
-
 import java.util.Scanner;
 
 public class Studikasus229 {
